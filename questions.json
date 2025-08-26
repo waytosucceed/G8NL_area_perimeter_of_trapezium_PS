@@ -1,0 +1,144 @@
+{
+  "heading": "Perimeter and Area of a Trapezium",
+  "topics": [
+    {
+      "heading": "Perimeter and Area of a Trapezium",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": ["A trapezium has sides 10 cm, 12 cm, 8 cm, and 6 cm. What is its perimeter?"],
+    "options": [
+      { "text": "30 cm" },
+      { "text": "34 cm" },
+      { "text": "36 cm" },
+      { "text": "38 cm" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 2,
+    "question": ["The perimeter of a trapezium is 100 cm. Three of its sides are 24 cm, 26 cm, and 20 cm. Find the fourth side."],
+    "options": [
+      { "text": "30 cm" },
+      { "text": "28 cm" },
+      { "text": "26 cm" },
+      { "text": "22 cm" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 3,
+    "question": ["In an isosceles trapezium, the non-parallel sides are 13 cm each, and the parallel sides are 20 cm and 12 cm. Find the perimeter."],
+    "options": [
+      { "text": "58 cm" },
+      { "text": "59 cm" },
+      { "text": "60 cm" },
+      { "text": "61 cm" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": ["A trapezium has bases 14 cm and 26 cm, and the height is 8 cm. Find the area."],
+    "options": [
+      { "text": "150 cm²" },
+      { "text": "160 cm²" },
+      { "text": "170 cm²" },
+      { "text": "180 cm²" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": ["The bases of a trapezium are 25 cm and 15 cm. The height is 10 cm. What is its area?"],
+    "options": [
+      { "text": "180 cm²" },
+      { "text": "190 cm²" },
+      { "text": "200 cm²" },
+      { "text": "210 cm²" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 6,
+    "question": ["The area of a trapezium is 180 cm², and the height is 6 cm. If one base is 20 cm, what is the other base?"],
+    "options": [
+      { "text": "30 cm" },
+      { "text": "40 cm" },
+      { "text": "35 cm" },
+      { "text": "25 cm" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": ["The perimeter of a trapezium is 100 cm. Three of its sides are equal, and the fourth side is 40 cm. Find the length of each equal side.<br> Each of the equal sides = ______ cm"],
+    "input": [""],
+    "answer": ["20"]
+  },
+  {
+    "questionNo": 8,
+    "question": [" A trapezium has sides (x + 5) cm, (x – 3) cm, 2x cm, and 14 cm. If the perimeter is 66 cm, find x and the side lengths.<br> The value of x = ______.______ cm<br>The sides are ______.______ cm, ______.______ cm, ______ cm, ______ cm"],
+    "input": ["","","","","","","",""],
+    "answer": ["12","5","17","5","9","5","25","14"]
+  },
+  {
+    "questionNo": 9,
+    "question": ["The area of a trapezium is 1020 cm². Its height is 20 cm, and one of the bases is 42 cm.<br> Then  the other base is ______ cm"],
+    "input": [""],
+    "answer": ["60"]
+  },
+  {
+    "questionNo": 10,
+    "question": ["Find the area and perimeter of the following isosceles trapezium.<br>Perimeter = ______ cm<br>Area = ______ cm²"],
+    "input": ["",""],
+    "answer": ["50","120"],
+    "image": "./assests/images/question/8.png"
+  },
+  {
+    "questionNo": 11,
+    "question": ["A trapezium has:<br><b>Base₁</b> = 16 cm, <b>Base₂</b> = 8 cm, <b>Legs</b> = 6 cm each, <b>Height</b> = ?<br> <b>Area</b> = 72 cm²<br>Then the height is ______ cm and perimeter is ______ cm"],
+    "input": ["",""],
+    "answer": ["6","36"]
+  },
+  {
+    "questionNo": 12,
+    "question": ["A trapezium has a perimeter 50 cm. The sides are:<br><b>Base₁</b> = 14 cm, <b>Base₂</b> = 10 cm, <b>One leg</b> = 11cm<br>  Find the other leg. Then find area if height = 6 cm<br>Other leg = ______ cm and Area = ______ cm²"],
+    "input": ["",""],
+    "answer": ["15","72"]
+  },
+  {
+    "questionNo": 13,
+    "question": ["A trapezium has:<br> <b>Bases:</b> x cm and x+6, <b>Legs:</b> 5 cm and 7 cm<br><b>Height</b> = 4 cm, <b>Area</b> = 88 cm²<br>Find x, then calculate perimeter.<br> The value of x = ______ and perimeter = ______ cm"],
+    "input": ["",""],
+    "answer": ["19","56"]
+  },
+  {
+    "questionNo": 14,
+    "question": ["A trapezium has:<br><b>Height = 5 cm<br><b>Legs</b> = 7 cm and 9 cm<br><b>Area</b> = 90 cm²<br>If one base is 10 cm, find the other base and perimeter.<br> Other base = ______ cm and perimeter = ______ cm"],
+    "input": ["",""],
+    "answer": ["26","52"]
+  },
+  {
+    "questionNo": 15,
+    "question": ["A trapezium has sides:<br><b>Base₁</b> = 2x+3, <b>Base₂</b> = x+5<br><b>Legs</b> = 8 cm and 7 cm, <b>Perimeter</b> = 50 cm<br>Find x, then find the area if height = 6 cm.<br>The value of x = ______ and Area = ______ cm²"],
+    "input": ["",""],
+    "answer": ["9","105"]
+  },
+  {
+    "questionNo": 16,
+    "question": ["The following trapezium has area 115 cm².<br> Then the value of x is ______ cm<br> and the perimeter is ______ cm"],
+    "input": ["",""],
+    "answer": ["19","62"],
+    "image": "./assests/images/question/9.png"
+  }
+]
+
+
+
+
+
+
+    }
+  ]
+}
